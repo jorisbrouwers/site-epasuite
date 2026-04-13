@@ -1,0 +1,6 @@
+baseURL = 'https://epasuite.nl/'
+languageCode = 'nl'
+title = 'EPA Suite'
+
+[params]
+  contactEmail = 'joris.brou@gmail.com'

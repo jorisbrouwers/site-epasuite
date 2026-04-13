@@ -1,0 +1,411 @@
+{{ define "main" }}
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 1: HERO
+     ───────────────────────────────────────────── -->
+<section class="hero">
+  <div class="container">
+    <h1>EPA Suite</h1>
+    
+    <p>Een toolbox voor EP-adviseurs. Minder handwerk, meer overzicht.</p>
+
+    <p><strong>Ik ben op zoek naar adviseurs die de toolbox willen proberen, zodat ik kan bepalen of er behoefte is en feedback kan verzamelen.</strong></p>
+
+    <a href="#contact" class="tekst-contact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); history.replaceState(null,'',window.location.pathname); return false;">Neem contact op</a>
+    <!--<p>↓</p> -->
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 2: HERKENNING (PIJNPUNTEN)
+     ───────────────────────────────────────────── 
+<section>
+  <div class="container">
+    <div class="section-heading">
+      <h2>Herken je dit?</h2>
+      <p>Het werk van de EP-adviseur bestaat uit veel repetitieve stappen. </p>
+      <p>EPA Suite neemt een deel daarvan over.</p>
+    </div>
+
+    <div class="pijnpunten-grid">
+
+        <div class="pijnpunt-card">
+        <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <h3>Doorsnedes handmatig tekenen</h3>
+        <p>Een doorsnede maken kost iedere keer tijd, zelfs met een template in OneNote.</p>
+      </div>
+
+      <div class="pijnpunt-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="12" y2="14"/></svg>
+        </div>
+        <h3>Kozijnmaten steeds opnieuw overtikken</h3>
+        <p>Elke opname, ieder kozijn weer. Hoeveel meet jij er per week?</p>
+      </div>
+
+
+
+      <div class="pijnpunt-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Informatie verspreid over alles</h3>
+        <p>In foto's, op papier en in je hoofd. Bij een gerenoveerde woning met aanbouw, opbouw, nieuwe dakkapel... Overzicht houden kan uitdagend zijn.</p>
+      </div>
+
+      <div class="pijnpunt-card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="3" width="7" height="7" rx="1"/>
+            <rect x="3" y="14" width="7" height="7" rx="1"/>
+            <rect x="14" y="14" width="7" height="7" rx="1"/>
+          </svg>
+        </div>
+        <h3>Berekeningen verwerken in het dossier</h3>
+      
+        <p>Handmatig rekenen en documenteren kost onnodig tijd.</p>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+-->
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 3: MODULE — DOORSNEDE
+     ───────────────────────────────────────────── -->
+<section class="module-section">
+  <div class="container">
+    <div class="module-grid">
+      <div class="module-text">
+        <span class="module-tag">Module 1</span>
+          
+                <h2>Doorsnede-tool</h2>
+
+          <p>Doorsnedes in seconden klaar: vul maten in en de tool genereert de doorsnede direct op schaal.</p>
+          <p>Waarden zijn afgeleid van jouw invoer en worden automatisch berekend en bijgewerkt.</p>
+          <p>Zeer flexibel, bijna alle gebouwen zijn te repliceren.</p>
+
+
+          <ul>
+            <li>Spiegelmodus voor symmetrische gebouwen</li>
+            <li>Visuele check: direct zichtbaar als maten niet uitkomen</li>
+            <li>Opslaan als afbeelding</li>
+          </ul>
+
+        <a href="#" class="meer-info-link" onclick="openPopup('doorsnede'); return false;">Voorbeelden</a>
+      </div>
+
+      <div class="module-visual">
+        <img src="/images/doorsnede_thumb.jpg" alt="Screenshot Doorsnede">
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 4: MODULE — KOZIJNEN
+     ───────────────────────────────────────────── -->
+<section class="module-section">
+  <div class="container">
+    <div class="module-grid reverse">
+
+      <div class="module-text">
+        <span class="module-tag">Module 2</span>
+
+        <h2>Kozijnen</h2>
+
+        <p>Gebruik Bluetooth om je afstandsmeter te verbinden met de EPA Suite.</p>
+
+        <p>Klik op een ruimteknop (entree, keuken, slaapkamer 1, enz.), en meet direct het kozijn op.</p>
+          
+        <p>Klaar. Alles is ingevuld. Alleen aanpassen waar nodig.</p>
+
+        <p>De minusfunctie op de afstandsmeter werkt uitstekend: nieuwe rij wordt automatisch toegevoegd en de tweede meting wordt bij de eerste in mindering gebracht.</p>
+
+        <p>Met een slimme macrofunctie worden alle kozijnen automatisch overgebracht naar Uniec.</p>
+
+        <ul>
+          <li>De 65% regel voor deuren wordt automatisch berekend</li>  
+          <li>Invoeren belemmeringen en zonwering vlotter dan Uniec</li>
+          <li>Kozijnen kopiëren of verplaatsen naar andere gevels</li>
+          <li>Doorgaan met meten, ook wanneer Uniec onbereikbaar is</li>
+        </ul>
+
+
+        <!-- <a href="#" class="meer-info-link" onclick="openPopup('kozijnen'); return false;">Meer info</a> -->
+      </div>
+
+      <div class="module-visual">
+        <img src="/images/kozijnen_thumb.jpg" alt="Screenshot Kozijnen">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 5: MODULE — ISOLATIE MANAGER
+     ───────────────────────────────────────────── -->
+<section class="module-section">
+  <div class="container">
+    <div class="module-grid">
+
+      <div class="module-text">
+        <span class="module-tag">Module 3</span>
+        <h2>Isolatie Manager</h2>
+        <p>Complexe woning? Leg de isolatie per bouwdeel vast en markeer direct bewijs, dikte, materiaal en kwaliteitsverklaring. Zonder te hoeven schrijven.</p>
+        <p>Ook van de aanbouw, opbouw of andere bouwwerken, ieder met hun eigen isolatie eigenschappen.</p>
+        <ul>
+          <li>Centraal overzicht, niet langer verspreid over foto's, tekeningen, notities en facturen</li>
+          <li>Nooit iets vergeten, dat valt meteen op</li>
+          <li>Opslaan als PDF, later in één oogopslag zien hoe het ook al weer zat</li>
+        </ul>
+        <!-- <a href="#" class="meer-info-link" onclick="openPopup('isolatie-manager'); return false;">Meer info</a> -->
+      </div>
+
+      <div class="module-visual">
+        <img src="/images/isolatie-manager_thumb.jpg" alt="Screenshot Isolatie Manager">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 6: MODULE — EPA CALCULATOR
+     ───────────────────────────────────────────── -->
+<section class="module-section">
+  <div class="container">
+    <div class="module-grid reverse">
+
+      <div class="module-text">
+        <span class="module-tag">Module 4</span>
+        <h2>EPA Calculator</h2>
+
+<p>Voer maten in en gebruik de tab-toets: alle vlakken worden automatisch berekend en opgeteld. Maak een getal negatief om vlakken in mindering te brengen.</p>
+
+<p>Bereken verliesoppervlak, perimeter, gemiddelde leidinglengtes, gebruiksoppervlak, en een tweede rekenzone indien nodig.</p>
+
+<p>Sla op als tekstbestand. Lege velden worden genegeerd, dus vul alleen in wat nodig is en werk snel door.</p>
+
+        <ul>
+          <li>Kopieert automatisch de uitkomst, snel plakken in Uniec</li>
+          <li>Werkt in los venster, handig als je meerdere schermen gebruikt</li>
+          <li>Notities tabblad voor onderbouwingen</li>
+        </ul>
+        <!-- <a href="#" class="meer-info-link" onclick="openPopup('epa-calculator'); return false;">Meer info</a> -->
+      </div>
+
+      <div class="module-visual">
+        <img src="/images/epa-calculator_thumb.jpg" alt="Screenshot EPA Calculator">
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 7: WAAROM DIT BESTAAT
+     ───────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-heading">
+      <h2>Waarom bestaat de EPA Suite?</h2>
+    </div>
+
+    <div class="waarom">
+      <div class="waarom-tekst">
+
+        <p>Inmiddels heb ik veel woningopnames mogen doen, van eenvoudige rijtjeshuizen tot complexe, oudere panden.</p>
+
+        <p>Daarbij merkte ik hoeveel tijd er verloren ging aan repeterend werk: doorsnedes maken, berekeningen documenteren, administratief werk.</p>
+
+        <p>Werk dat eigenlijk gewoon automatisch zou moeten gaan. Vanuit die praktijk zijn deze tools ontstaan.</p>
+
+        <p>Wat begon als een simpele rekentool, is uitgegroeid tot een volwaardige applicatie met projectbeheer, Bluetooth, doorsnede-tool, isolatiebeheer en een rekenmachine speciaal gericht op EP-adviseurs.</p>
+
+        <p><strong>Ik ben nu op zoek naar adviseurs die dit willen testen, zodat ik kan bepalen of er behoefte is en feedback kan verzamelen.</strong></p>
+        
+        <p>Lijkt je dit interessant? Neem contact op!</p>
+
+        <p></p>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 8: CALL TO ACTION
+     ───────────────────────────────────────────── -->
+<section id="contact" class="cta-sectie">
+  <div class="container">
+    <h2>Interesse of feedback?</h2>
+    <p>EPA Suite is momenteel in testfase. Wil je de tool proberen of heb je vragen? Stuur een bericht, of bel mij even.</p>
+    <div class="cta-knoppen">
+      <a href="mailto:{{ .Site.Params.contactEmail }}" class="btn-cta">Stuur een mail</a>
+      <!-- <a href="/over-mij/" class="btn-cta-secondary">Over mij</a> -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     SECTIE 9: EXTRA FEATURES
+     ───────────────────────────────────────────── -->
+<section id="extra-features" class="extra-features-sectie">
+  <div class="container">
+    <h2>Er is meer!</h2>
+    <p class="sectie-intro">De EPA Suite bevat leuke extra's, zoals:</p>
+    <div class="extra-features-grid">
+
+      <div class="extra-feature-kaart">
+        <div class="extra-feature-icoon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"/><polyline points="12 12 20 7.5"/><polyline points="12 12 12 21"/><polyline points="12 12 4 7.5"/></svg>
+        </div>
+        <h3>Statistieken</h3>
+        <p>Aantal opnames, meest bezochte steden, etc.</p>
+      </div>
+
+      <div class="extra-feature-kaart">
+        <div class="extra-feature-icoon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Kaart</h3>
+        <p>Interactieve kaart met alle bezochte locaties</p>
+      </div>
+
+      <div class="extra-feature-kaart">
+        <div class="extra-feature-icoon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <h3>Foto-compressie Tool</h3>
+        <p>Maakt dossiers tot wel 75% kleiner</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     POPUPS (4×)
+     ───────────────────────────────────────────── -->
+
+<!-- POPUP: ISOLATIE MANAGER -->
+<div class="module-popup" id="popup-isolatie-manager">
+  <div class="module-popup-inhoud">
+    <button class="popup-sluit" onclick="sluitPopup()">×</button>
+    <div class="popup-header">
+      <span class="module-tag">Module 1</span>
+      <h2>Isolatie Manager</h2>
+    </div>
+    <div class="popup-body">
+      <p>TODO: Introductietekst over de Isolatie Manager.</p>
+      <img src="/images/placeholder.jpg" alt="Screenshot Isolatie Manager">
+      <p>TODO: Vervolguitleg, werkwijze, of een specifieke feature.</p>
+      <h3>TODO: Optionele subtitel</h3>
+      <p>TODO: Meer details, een tweede screenshot of GIF.</p>
+      <img src="/images/placeholder.jpg" alt="Screenshot Isolatie Manager detail">
+    </div>
+  </div>
+</div>
+
+<!-- POPUP: DOORSNEDE -->
+<div class="module-popup" id="popup-doorsnede">
+  <div class="module-popup-inhoud">
+    <button class="popup-sluit" onclick="sluitPopup()">×</button>
+    <div class="popup-header">
+      <span class="module-tag">Module 2</span>
+      <h2>Doorsnede</h2>
+    </div>
+    <div class="popup-body">
+      <p>TODO: Introductietekst over de Doorsnede tool.</p>
+      <img src="/images/placeholder.jpg" alt="Screenshot Doorsnede">
+      <p>TODO: Vervolguitleg of extra screenshot.</p>
+    </div>
+  </div>
+</div>
+
+<!-- POPUP: KOZIJNEN -->
+<div class="module-popup" id="popup-kozijnen">
+  <div class="module-popup-inhoud">
+    <button class="popup-sluit" onclick="sluitPopup()">×</button>
+    <div class="popup-header">
+      <span class="module-tag">Module 3</span>
+      <h2>Kozijnen</h2>
+    </div>
+    <div class="popup-body">
+      <p>TODO: Introductietekst over de Kozijnen tool.</p>
+      <img src="/images/placeholder.jpg" alt="GIF Kozijnen macro">
+      <p>TODO: Uitleg over de macro of Bosch-koppeling.</p>
+    </div>
+  </div>
+</div>
+
+<!-- POPUP: EPA CALCULATOR -->
+<div class="module-popup" id="popup-epa-calculator">
+  <div class="module-popup-inhoud">
+    <button class="popup-sluit" onclick="sluitPopup()">×</button>
+    <div class="popup-header">
+      <span class="module-tag">Module 4</span>
+      <h2>EPA Calculator</h2>
+    </div>
+    <div class="popup-body">
+      <p>TODO: Introductietekst over de EPA Calculator.</p>
+      <img src="/images/placeholder.jpg" alt="Screenshot EPA Calculator">
+      <p>TODO: Vervolguitleg, export-functie, of gebruik op twee monitors.</p>
+    </div>
+  </div>
+</div>
+
+<!-- OVERLAY -->
+<div class="popup-overlay" id="popup-overlay" onclick="sluitPopup()"></div>
+
+<script>
+  function openPopup(id) {
+    sluitPopup();
+    var popup = document.getElementById('popup-' + id);
+    var overlay = document.getElementById('popup-overlay');
+    if (popup) {
+      popup.style.display = 'flex';
+      overlay.style.display = 'block';
+      document.body.style.overflow = 'hidden';
+    }
+  }
+
+  function sluitPopup() {
+    document.querySelectorAll('.module-popup').forEach(function(p) {
+      p.style.display = 'none';
+    });
+    var overlay = document.getElementById('popup-overlay');
+    if (overlay) overlay.style.display = 'none';
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') sluitPopup();
+  });
+</script>
+
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <p>Momenteel in testfase. Feedback is welkom.</p>
+</footer>
+
+{{ end }}

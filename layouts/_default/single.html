@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="about-page">
+
+  <a href="/" class="about-terug">← Terug</a>
+
+  <div class="about-header">
+    <img class="about-foto" src="/images/profiel.jpg" alt="Foto van {{ .Site.Params.naam }}">
+
+    <div class="about-intro">
+      <h1>Joris Brouwers</h1>
+      <p class="about-functie"></p>
+      <p>In 2022 ben ik omgeschoold tot EP-adviseur. Sindsdien houd ik mij dagelijks bezig met het opnemen en uitwerken van energielabels voor woningen.</p>
+    </div>
+  </div>
+
+  <div class="about-body">
+      <p>Daarnaast optimaliseer ik graag processen met behulp van op maat gemaakte software. De autonomie binnen het vak van EP-adviseur sluit hier perfect op aan.</p>
+  </div>
+
+  <div class="about-contact">
+    <p>Vragen of interesse om te proberen?</p>
+    <a href="mailto:{{ .Site.Params.contactEmail }}" class="btn btn-primary">Stuur een mail</a>
+  </div>
+
+</div>
+{{ end }}
